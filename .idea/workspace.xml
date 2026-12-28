@@ -4,15 +4,12 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="a80e2de3-f3f6-445d-9b62-9b4a81afff7f" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Smart Academic Companion.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/smartAcademicCompanion/Main.java" afterDir="false" />
+    <list default="true" id="a80e2de3-f3f6-445d-9b62-9b4a81afff7f" name="Changes" comment="Initial project setup">
+      <change afterPath="$PROJECT_DIR$/.idea/codeStyles/codeStyleConfig.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/smartAcademicCompanion/Person.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/smartAcademicCompanion/Professor.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/smartAcademicCompanion/Student.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -32,6 +29,12 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "Muhnad07"
+  }
+}]]></component>
   <component name="GithubPullRequestsUISettings"><![CDATA[{
   "selectedUrlAndAccountId": {
     "url": "https://github.com/Muhnad07/Smart-Academic-Companion.git",
@@ -44,61 +47,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="0.0" />
-      <entry key="S5" value="0.0" />
-      <entry key="S10" value="0.0" />
-      <entry key="S30" value="0.0" />
-      <entry key="S60" value="0.0" />
-      <entry key="M2" value="0.0" />
-      <entry key="M5" value="0.0" />
-      <entry key="M10" value="0.0" />
-      <entry key="M15" value="0.0" />
-      <entry key="M30" value="0.0" />
-      <entry key="H1" value="0.0" />
-      <entry key="H2" value="0.0" />
-      <entry key="H4" value="0.0" />
-      <entry key="D1" value="0.0" />
-      <entry key="W1" value="0.0" />
+      <entry key="MS100" value="1.000676322982476" />
+      <entry key="MS500" value="1.2322902321475089" />
+      <entry key="S2" value="1.720865916403417" />
+      <entry key="S5" value="2.2882852756969823" />
+      <entry key="S10" value="3.0418770388503664" />
+      <entry key="S30" value="4.12390201227392" />
+      <entry key="S60" value="4.5252725600543044" />
+      <entry key="M2" value="4.752797140154192" />
+      <entry key="M5" value="5.0254451599737795" />
+      <entry key="M10" value="6.257819781510715" />
+      <entry key="M15" value="7.908989388559162" />
+      <entry key="M30" value="11.757205471431499" />
+      <entry key="H1" value="15.465278911745195" />
+      <entry key="H2" value="18.420603714793323" />
+      <entry key="H4" value="20.634711942878624" />
+      <entry key="D1" value="23.31733772676989" />
+      <entry key="W1" value="23.898697230763894" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.000000000000347" />
-      <entry key="MS500" value="1.0032216154242581" />
-      <entry key="S2" value="1.2382420536084977" />
-      <entry key="S5" value="1.5633877109559455" />
-      <entry key="S10" value="1.750591573997434" />
-      <entry key="S30" value="1.9087991139240637" />
-      <entry key="S60" value="1.9533095582884208" />
-      <entry key="M2" value="1.9763757259827903" />
-      <entry key="M5" value="1.9904824606213951" />
-      <entry key="M10" value="1.9952298531602612" />
-      <entry key="M15" value="1.996817368476159" />
-      <entry key="M30" value="1.9984074160763026" />
-      <entry key="H1" value="1.9992033907449986" />
-      <entry key="H2" value="1.9996016160176007" />
-      <entry key="H4" value="1.999800788166123" />
-      <entry key="D1" value="1.9999667952714242" />
-      <entry key="W1" value="1.9999952563998415" />
+      <entry key="MS100" value="5.045392974784942E-70" />
+      <entry key="MS500" value="1.382231841083227E-14" />
+      <entry key="S2" value="3.646907608083391E-4" />
+      <entry key="S5" value="0.06133846646146578" />
+      <entry key="S10" value="0.40303831594680506" />
+      <entry key="S30" value="1.5153564900523244" />
+      <entry key="S60" value="2.12857276278604" />
+      <entry key="M2" value="2.526094834259114" />
+      <entry key="M5" value="2.88763963547395" />
+      <entry key="M10" value="3.7158469696437946" />
+      <entry key="M15" value="4.707471740770692" />
+      <entry key="M30" value="6.910796471991622" />
+      <entry key="H1" value="8.966651943540752" />
+      <entry key="H2" value="10.602812018347903" />
+      <entry key="H4" value="11.886855936031944" />
+      <entry key="D1" value="13.555016486099811" />
+      <entry key="W1" value="13.933460349327628" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="2.190968236917739E-6" />
-      <entry key="MS500" value="0.07398952821890135" />
-      <entry key="S2" value="0.6366556692617351" />
-      <entry key="S5" value="1.1921866634834641" />
-      <entry key="S10" value="1.5271410989744614" />
-      <entry key="S30" value="1.8234292766687237" />
-      <entry key="S60" value="1.9090726928529318" />
-      <entry key="M2" value="1.9538533471505457" />
-      <entry key="M5" value="1.9813744449893658" />
-      <entry key="M10" value="1.9906591550573316" />
-      <entry key="M15" value="1.9937665140356935" />
-      <entry key="M30" value="1.9968801243041887" />
-      <entry key="H1" value="1.9984392780888054" />
-      <entry key="H2" value="1.999219442917857" />
-      <entry key="H4" value="1.9996096724134447" />
-      <entry key="D1" value="1.9999349385891922" />
-      <entry key="W1" value="1.9999907053458763" />
+      <entry key="MS100" value="0.23004691265621877" />
+      <entry key="MS500" value="0.7454093194906782" />
+      <entry key="S2" value="1.0304974306852794" />
+      <entry key="S5" value="1.6966029120909942" />
+      <entry key="S10" value="2.8661947230227214" />
+      <entry key="S30" value="5.295012767220769" />
+      <entry key="S60" value="6.448544728658711" />
+      <entry key="M2" value="7.1662171984333956" />
+      <entry key="M5" value="7.864289622464487" />
+      <entry key="M10" value="9.944487853211045" />
+      <entry key="M15" value="12.593228318890564" />
+      <entry key="M30" value="18.65227665518961" />
+      <entry key="H1" value="24.422212209626665" />
+      <entry key="H2" value="29.01788429005271" />
+      <entry key="H4" value="32.51857486911179" />
+      <entry key="D1" value="36.871812825007694" />
+      <entry key="W1" value="37.832078965642985" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo"><![CDATA[{
@@ -106,6 +109,9 @@
   "fromUser": false
 }]]></component>
   <component name="ProjectId" id="3O6RqQTfOa7RiU7GgqLc1SfLYDa" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
@@ -117,6 +123,7 @@
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
     "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
     "git-widget-placeholder": "master",
@@ -128,6 +135,7 @@
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
     "onboarding.tips.debug.path": "C:/Users/HP/IdeaProjects/مشروع مقرر مادة oop/Smart Academic Companion/src/Main.java",
+    "settings.editor.selected.configurable": "preferences.sourceCode",
     "to.speed.mode.migration.done": "true"
   }
 }]]></component>
@@ -147,9 +155,22 @@
       <option name="presentableId" value="Default" />
       <updated>1798462228268</updated>
     </task>
+    <task id="LOCAL-00001" summary="Initial project setup">
+      <option name="closed" value="true" />
+      <created>1798464316127</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1798464316127</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Initial project setup" />
+    <option name="LAST_COMMIT_MESSAGE" value="Initial project setup" />
   </component>
 </project>
