@@ -7,6 +7,10 @@ public class Course {
     private int totalLectures;
     private Professor professor;
 
+    public String getName() {
+        return name;
+    }
+
     public Course(String name, int accreditedUnits, int chaptersCount, int totalLectures, Professor professor) {
         this.name = name;
         this.accreditedUnits = accreditedUnits;
